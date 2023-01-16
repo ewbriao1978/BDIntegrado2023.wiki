@@ -356,4 +356,4 @@ Apresentação da Disciplina
 
 [ER - Tipos de Relacionamentos](https://github.com/IgorAvilaPereira/pmbd2022_2sem/blob/main/4relacionamentos-er.md)
 
-[Slides - ER](https://github.com/IgorAvilaPereira/pmbd2022_2sem/raw/main/2introducao-er.pdf)
+[Slides - ER](https://github.com/ewbriao1978/BDIntegrado2023/blob/main/2introducao-er.md)
