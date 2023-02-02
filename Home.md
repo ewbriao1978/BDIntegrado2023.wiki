@@ -1,7 +1,22 @@
 # Cronograma
 
+
+1 bim. 
+* 16/02/2023 - Apresentação da Disciplina - Introdução a B.D
+* 23/02/2023 - Introdução a Modelagem Conceitual (ER)
+* 02/03/2023 - Introdução a Modelagem Conceitual
+* 09/03/2023 - Modelagem Conceitual e Exercícios
+* 16/03/2023 - Modelagem Conceitual e Exercícios
+* 23/03/2023 - Modelagem Conceitual e Exercícios
+* 30/03/2023 - Prova
+* 06/04/2023 - Modelagem Conceitual e Exercícios
+* 13/04/2023 - Modelagem Conceitual e Exercícios
+* 20/04/2023 - Modelagem Conceitual e Exercícios
+* 27/04/2023 - Trabalho
+* 04/05/2023 - Modelagem Conceitual e Exercícios
 <!--
-* 01/08/2022 - Apresentação da Disciplina - Introdução a B.D - Introdução a Modelagem Conceitual (ER)  
+
+Introdução a Modelagem Conceitual (ER)  
 * 08/08/2022 - Lista de Exercícios - ER  
 * 15/08/2022 - Continuação - Lista ER 
 * 22/08/2022 - ER: Herança, Entidade Fraca e Entidade Associativa  
