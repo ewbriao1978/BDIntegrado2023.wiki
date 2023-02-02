@@ -27,13 +27,13 @@ Introdução a Modelagem Conceitual (ER)
 * 17/10/2022 - Exercícios
 * 24/10/2022 - **[Entrega Trabalho 1 (2.0)](https://github.com/ewbriao1978/BDIntegrado2023/wiki/Trabalhos#trabalho-1---manuten%C3%A7%C3%A3o-de-laborat%C3%B3rios-de-inform%C3%A1tica) + Atividade Avaliada 2 – ER + Modelo Relacional (4.0) - Fim 1º bim.**
 * 31/10/2022 - DDL
-* 07/11/2022 - Exercícios-->
+* 07/11/2022 - Exercícios
 * 14/11/2022 - Exercícios					
 * 21/11/2022 - Atividade Avaliada 3 - DDL (4.0)					
 * 28/11/2022 - SQL Básico (SELECT	 DELETE	 UPDATE	 WHERE	 CONDICIONAIS	 OPERADORES LÓGICOS E ETC.)
 * 05/12/2022 - Exercícios					
 * 12/12/2022 - Entrega Trabalho 2 (2.0) + Atividade Avaliada 4 – DDL + SQL (4.0) - Fim da Unidade 2		
-
+-->
 ***
 
 <!-- 
