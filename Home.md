@@ -127,14 +127,13 @@ Introdução a Modelagem Conceitual (ER)
 
 # Aulas
 
-## 14/11
+## SQL e Exercícios
 
 Exercícios - Modelagem Física - SQL (DDL)
 
 ***
 
-## 07/11
-
+## SQL e exercícios
 **Modelagem Física - SQL (DDL):**
 
 [Atividade Avaliada 1](https://github.com/ewbriao1978/BDIntegrado2023/raw/main/pmbd2022_2sem_1atividade_avaliada_er.pdf)
@@ -165,7 +164,7 @@ Exercícios - Modelagem Física - SQL (DDL)
 
 ***
 
-## 31/10
+## SQL <!-- 31/10 -->
 
 **Modelagem Física - SQL (DDL):**
 
@@ -187,7 +186,7 @@ Exercícios - Modelagem Física - SQL (DDL)
 
 ***
 
-## 24/10
+## Aula ER <!-- 24/10 -->
 
 [Entrega Trabalho 1 (2.0)](https://github.com/ewbriao1978/BDIntegrado2023/wiki/Trabalhos#trabalho-1---manuten%C3%A7%C3%A3o-de-laborat%C3%B3rios-de-inform%C3%A1tica) 
 
@@ -195,7 +194,7 @@ Atividade Avaliada 2 – ER + Modelo Relacional (4.0) - Fim 1º bim.
 
 ***
 
-## 17/10
+## Aula ER <!-- 17/10 --> 
 
 [Conversão dos ER's da Atividade Avaliada para Modelo Relacional](https://github.com/ewbriao1978/BDIntegrado2023/raw/main/pmbd2022_2sem_1atividade_avaliada_er.pdf)
 
@@ -203,7 +202,7 @@ Atividade Avaliada 2 – ER + Modelo Relacional (4.0) - Fim 1º bim.
  
 ***
 
-## 03/10
+## Aula ER <!-- 03/10 -->
 
 [Continuação - Lista Modelo Relacional](https://github.com/ewbriao1978/BDIntegrado2023/wiki/Listas#lista-1---modelo-relacional)
 
@@ -213,7 +212,7 @@ Atividade Avaliada 2 – ER + Modelo Relacional (4.0) - Fim 1º bim.
 
 ***
 
-## 26/09
+## Aula ER <!-- 26/09 -->
 
 [Exemplo - Aula](https://github.com/ewbriao1978/BDIntegrado2023/raw/main/aula260922-estrategias-mapeamento-er-para-modelo-relacional.dia)
 
@@ -278,7 +277,7 @@ Atividade Avaliada 2 – ER + Modelo Relacional (4.0) - Fim 1º bim.
 
  ***
 
-## <!-- 19/09/2022 - --> Atividades Letiva Suspensa
+## <!-- 19/09/2022 -  Atividades Letiva Suspensa -->
 
 ***
 
