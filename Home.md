@@ -278,29 +278,29 @@ Atividade Avaliada 2 – ER + Modelo Relacional (4.0) - Fim 1º bim.
 
  ***
 
-## 19/09/2022 - Atividades Letiva Suspensa
+## <!-- 19/09/2022 - --> Atividades Letiva Suspensa
 
 ***
 
-## 12/09/2022 - Atividade Avaliada - ER (4.0)
+## <!-- 12/09/2022 - --> Atividade Avaliada - ER (4.0)
 
 Atividade Avaliada - ER (4.0)
 
 ***
 
-## 05/09 - Lista ER
+## <!-- 05/09 - -->Lista ER
 
 * Continuação - Lista ER
 
 ***
 
-## 29/08 - Lista ER
+## <!--29/08 - -->Lista ER
 
 * Continuação - Lista ER
 
 ***
 
-## 22/08 - ER: Herança, Entidade Fraca e Entidade Associativa
+## <!--22/08 - -->ER: Herança, Entidade Fraca e Entidade Associativa
 
 [Continuação - Lista ER](https://github.com/ewbriao1978/BDIntegrado2023/wiki/Listas)
 
@@ -316,14 +316,14 @@ Atividade Avaliada - ER (4.0)
 
 ***
 
-## 15/08 - Lista ER
+## <!-- 15/08 - --> Lista ER
 
 * Continuação - Lista ER
 
 ***
 
 
-## 08/08 - Lista ER
+## <!-- 08/08 - --> Lista ER
 
  * [Introdução - Etapas de um Projeto de um B.D](https://github.com/ewbriao1978/BDIntegrado2023/blob/main/1ntroducao.md)
     1. Modelagem **Conceitual ([Diagrama de Entidade Relacionamento](https://github.com/ewbriao1978/BDIntegrado2023/blob/main/2introducao-er.md#modelo-conceitual-diagrama-entidade-relacionamento))**
