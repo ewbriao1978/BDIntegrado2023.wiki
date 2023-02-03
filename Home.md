@@ -361,7 +361,7 @@ Atividade Avaliada - ER (4.0)
 
 ***
 
-## 01/08 - Apresentação da Disciplina
+## <!--01/08> - Apresentação da Disciplina
 
 Apresentação da Disciplina
 
